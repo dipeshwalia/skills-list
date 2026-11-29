@@ -2,8 +2,8 @@
 
 - Original author: Ayoub Ghriss.
 - Original repository: [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd).
-- Original skill: [i-have-adhd](https://github.com/ayghri/i-have-adhd/tree/1ecea1993b7fce257ffbd686c070948b5e07eda6/skills/i-have-adhd).
-- Reviewed upstream revision: [`1ecea1993b7fce257ffbd686c070948b5e07eda6`](https://github.com/ayghri/i-have-adhd/commit/1ecea1993b7fce257ffbd686c070948b5e07eda6).
+- Original skill: [i-have-adhd](https://github.com/ayghri/i-have-adhd/tree/bc3cc3caab7f4c296ac1fc8ad6b36797bee03825/skills/i-have-adhd).
+- Reviewed upstream revision: [`bc3cc3caab7f4c296ac1fc8ad6b36797bee03825`](https://github.com/ayghri/i-have-adhd/commit/bc3cc3caab7f4c296ac1fc8ad6b36797bee03825).
 - License: MIT; the original copyright and complete notice are copied verbatim in [LICENSE.upstream](LICENSE.upstream).
 
 Original instructions, supporting resources, and invocation metadata are preserved. Local additions are this provenance file and `LICENSE.upstream`.

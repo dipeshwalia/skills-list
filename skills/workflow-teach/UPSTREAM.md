@@ -2,8 +2,8 @@
 
 - Original author: Matt Pocock.
 - Original repository: [mattpocock/skills](https://github.com/mattpocock/skills).
-- Original skill: [teach](https://github.com/mattpocock/skills/tree/d65391149dbb5fe76478e76fa8d5122b2aa5a70e/skills/productivity/teach).
-- Reviewed upstream revision: [`d65391149dbb5fe76478e76fa8d5122b2aa5a70e`](https://github.com/mattpocock/skills/commit/d65391149dbb5fe76478e76fa8d5122b2aa5a70e).
+- Original skill: [teach](https://github.com/mattpocock/skills/tree/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/productivity/teach).
+- Reviewed upstream revision: [`255351f0a1d3a3a1b6fcf87200c1110f5e8c5777`](https://github.com/mattpocock/skills/commit/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777).
 - License: MIT; the original copyright and complete notice are copied verbatim in [LICENSE.upstream](LICENSE.upstream).
 
 Original instructions, supporting resources, and invocation metadata are preserved. Local additions are this provenance file and `LICENSE.upstream`.

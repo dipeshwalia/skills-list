@@ -1,9 +1,9 @@
 # Original-source attribution
 
-- Original author: Lauren Tan, as credited in [pstack's plugin metadata](https://github.com/cursor/plugins/blob/41e400932eca14f289e7db717a70455256b6d388/pstack/plugin.json).
+- Original author: Lauren Tan, as credited in [pstack's plugin metadata](https://github.com/cursor/plugins/blob/4d5593ed7f5d978ab643800443aad3d8c131d289/pstack/plugin.json).
 - Original repository: [cursor/plugins](https://github.com/cursor/plugins), pstack plugin.
 - Original skill: [how](https://github.com/cursor/plugins/tree/main/pstack/skills/how).
-- Reviewed upstream revision: [`41e400932eca14f289e7db717a70455256b6d388`](https://github.com/cursor/plugins/tree/41e400932eca14f289e7db717a70455256b6d388/pstack/skills/how).
+- Reviewed upstream revision: [`4d5593ed7f5d978ab643800443aad3d8c131d289`](https://github.com/cursor/plugins/tree/4d5593ed7f5d978ab643800443aad3d8c131d289/pstack/skills/how).
 - Original copyright: Copyright (c) 2026 Lauren Tan.
 - License: MIT, from [pstack/LICENSE](../../LICENSE); the complete original notice is copied verbatim in [LICENSE.upstream](LICENSE.upstream).
 

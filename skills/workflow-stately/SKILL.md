@@ -1,6 +1,6 @@
 ---
 name: workflow-stately
-description: Generate a diagram of a process or flow in Stately, model a flow as an interactive Stately statechart, check a protocol or flow against invariants with a bundled native statechart checker (TLA+ optional), find implicit state machines in application code, make them explicit as checked XState machines, check a fix, and review a diff or pull request for state bugs. Use for /workflow-stately, "find all of the implicit state machines in my app", "make these flags explicit", "check my fix", statechart or protocol analysis, safety/liveness/deadlock checks, counterexample replay, hidden-state discovery, state-bug review of a change, app behavior documentation, and visual behavior proposals in any framework.
+description: Generate a diagram of a process or flow in Stately, model a flow as an interactive Stately statechart, check a protocol or flow against invariants with a bundled native statechart checker (TLA+ optional), find implicit state machines in application code, make them explicit as checked XState machines, check a fix, and review a diff or pull request for state bugs. Use for /workflow-stately, /workflow-statechart (check a TLA+ spec and draw it as a statechart), "find all of the implicit state machines in my app", "make these flags explicit", "check my fix", statechart or protocol analysis, safety/liveness/deadlock checks, counterexample replay, hidden-state discovery, state-bug review of a change, app behavior documentation, and visual behavior proposals in any framework.
 ---
 
 This collection uses category-prefixed invocation names. When referring to another bundled skill, use its name from [the collection map](COLLECTION.md).
@@ -15,6 +15,7 @@ Common requests and their workflows:
 | "model this flow"                                               | [Model a flow](#model-a-flow)                                     |
 | "show me the happy path" or "play through this scenario"        | [Present scenarios](#present-scenarios)                           |
 | "check that this protocol follows these invariants"             | [Check invariants](#check-invariants)                             |
+| "/workflow-statechart" or "check this TLA+ spec and draw it"             | [Check invariants](#check-invariants)                             |
 | "find all of the implicit state machines in my app"             | [Find implicit state machines](#find-implicit-state-machines)     |
 | "make these flags explicit" or "turn this into a state machine" | [Make a machine explicit](#make-a-machine-explicit)               |
 | "check my fix" or "does this change fix the bug"                | [Check a fix](#check-a-fix)                                       |
@@ -38,8 +39,10 @@ link to an unsaved graph, `save_stately_models` and
 `session.highlights` when the user asks to see a path on a saved model. A link
 in the answer is enough; open the editor only on request, and keep background
 documentation quiet. If a save the user asked for is not permitted or fails,
-report any models the error lists as saved, then call `visualize_machine` for
-the rest and say they were not saved. Skip this for background documentation
+report any models the error lists as saved. For several remaining models, call
+`visualize_machines` in batches of up to 20. For one remaining model, call
+`visualize_machine`.
+Say which models were not saved. Skip this for background documentation
 saves. Copy each returned link exactly as the tool returned it, and say so when
 the tool returns no link. Without a connection or sign-in, give an XState v6
 config (JSON or TypeScript) the user can import into Stately, and say how to
@@ -66,12 +69,18 @@ different model.
 For a described process, author an XState v6 JSON config with named states,
 events, and object transitions. Call `visualize_machine` with
 `{ format: "json", machine: config }`. Return the Stately link and show the
-interactive diagram or PNG when supported. In a terminal or other text-only
-interface, pass `presentation: "unicode"` or `presentation: "ascii"` and
-display the returned diagram in a monospace code block. This creates a
+interactive diagram or PNG when supported. Omit `presentation`: the default
+requests both the PNG and a Unicode text diagram. Pass `presentation: "unicode"`
+or `presentation: "ascii"` only when the user asks for a text diagram, and
+display it in a monospace code block. This creates a
 temporary visualization without saving a hosted model.
-For several charts, use `visualize_machines`. Use `export_machine_image` when
-an explicit PNG or SVG artifact is requested. Rendering uses the shared editor
+For several charts, including "show me what the state machines look like",
+call `visualize_machines` with up to 20 models in one temporary workspace.
+For larger sets, split the models into batches. If the host catalog omits the
+batch tool, refresh the connection and report if the shared workspace is
+still unavailable. Pass `direction`
+only when requested. Use `export_machine_image` when an explicit PNG or SVG
+artifact is requested. Rendering uses the shared editor
 presentation without launching a browser. Do not substitute Mermaid unless
 requested. For code-derived flows, follow the source-evidence workflow below.
 If MCP is unavailable and the Stately CLI is installed, write the config to a
@@ -91,7 +100,8 @@ Read the relevant source, contracts, and tests first. Then:
 2. With a signed-in connection, save with `save_stately_models`: one machine
    per flow, stable IDs, hierarchy, guards, actions, actors, and per-entity
    evidence that cites repository-relative line ranges plus the exact source
-   snapshot and physical working directory. Mark each item observed, inferred,
+   snapshot and the project folder name as `workingDirectory` (never an
+   absolute path). Mark each item observed, inferred,
    or assumed. First call `validate_machine` with
    `{ format: "xgraph", machine: graph }` when available, then
    `visualize_machine` with the same input only when the user asks to see
@@ -110,7 +120,9 @@ Read the relevant source, contracts, and tests first. Then:
 For "help me understand this app", onboarding, or keeping app documentation
 current after code changes, follow
 [app-understanding.md](references/app-understanding.md) and use the
-`understand_app` and `maintain_app` prompts when exposed. For proposals, source
+`understand_app` and `maintain_app` prompts when exposed. To show what a new
+user can do, with evidence from code, tests, docs and the running app, follow
+[evidence-angles.md](references/evidence-angles.md). For proposals, source
 freshness, applying an authorized change, and regenerating from the resulting
 code, follow [native-workflow.md](references/native-workflow.md). A graph edit
 is never a code change; implement only after explicit authorization.
@@ -245,7 +257,9 @@ re-trace it from its cited lines.
    readable `.view.mjs` following
    [model-authoring.md](references/model-authoring.md), and run
    `sh SKILL_DIR/scripts/stately-check check Flow.tla --config Flow.cfg --view Flow.view.mjs --out NEW_RUN_DIR --json`.
-   The first TLA+ run downloads a Java runtime and TLC; see
+   The first TLA+ run downloads a Java runtime and TLC. An `everystate` on PATH
+   replaces TLC; when the user asks for everystate, set `STATELY_EVERYSTATE`
+   to its path for the run, or link the install page if it is missing. See
    [formal-checking.md](references/formal-checking.md) for runtime setup,
    projections, and timeouts.
 

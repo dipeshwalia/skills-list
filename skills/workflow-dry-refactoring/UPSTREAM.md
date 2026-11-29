@@ -2,8 +2,8 @@
 
 - Original author: Andrey Kucherenko.
 - Original repository: [kucherenko/jscpd](https://github.com/kucherenko/jscpd).
-- Original skill: [dry-refactoring](https://github.com/kucherenko/jscpd/tree/28d2236026990badcabbd3ae3f73171b78cf77b1/skills/dry-refactoring).
-- Reviewed upstream revision: [`28d2236026990badcabbd3ae3f73171b78cf77b1`](https://github.com/kucherenko/jscpd/commit/28d2236026990badcabbd3ae3f73171b78cf77b1).
+- Original skill: [dry-refactoring](https://github.com/kucherenko/jscpd/tree/45390947bd3c77ed2c0a9a5863852197505a6821/skills/dry-refactoring).
+- Reviewed upstream revision: [`45390947bd3c77ed2c0a9a5863852197505a6821`](https://github.com/kucherenko/jscpd/commit/45390947bd3c77ed2c0a9a5863852197505a6821).
 - License: MIT; the original copyright and complete notice are copied verbatim in [LICENSE.upstream](LICENSE.upstream).
 
 Original instructions, supporting resources, and invocation metadata are preserved. Local additions are this provenance file and `LICENSE.upstream`.

@@ -17,7 +17,7 @@
     "source": "mattpocock/skills",
     "author": "Matt Pocock",
     "license": { "file": "LICENSE", "name": "MIT", "copyright": "2026 Matt Pocock" },
-    "reviewed": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+    "reviewed": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "category": "Workflow",
     "skills": [
       {
@@ -90,7 +90,7 @@
     "source": "cursor/plugins/pstack",
     "author": "Lauren Tan",
     "license": { "file": "LICENSE", "name": "MIT", "copyright": "2026 Lauren Tan" },
-    "reviewed": "41e400932eca14f289e7db717a70455256b6d388",
+    "reviewed": "4d5593ed7f5d978ab643800443aad3d8c131d289",
     "skills": [
       {
         "name": "how",
@@ -101,7 +101,7 @@
       {
         "name": "statechart",
         "category": "Workflow",
-        "purpose": "Check TLA+ state models and produce Mermaid statecharts.",
+        "purpose": "Check TLA+ state models or Lean 4 proofs and produce Mermaid diagrams.",
         "exclude": ["scripts/test"]
       },
       {
@@ -121,7 +121,7 @@
     "source": "ayghri/i-have-adhd",
     "author": "Ayoub Ghriss",
     "license": { "file": "LICENSE", "name": "MIT", "copyright": "2026 Ayoub Ghriss" },
-    "reviewed": "1ecea1993b7fce257ffbd686c070948b5e07eda6",
+    "reviewed": "bc3cc3caab7f4c296ac1fc8ad6b36797bee03825",
     "category": "Writing",
     "skills": [
       { "name": "i-have-adhd", "purpose": "Make answers direct, scannable, and easier to follow." }
@@ -131,7 +131,7 @@
     "source": "kucherenko/jscpd",
     "author": "Andrey Kucherenko",
     "license": { "file": "LICENSE", "name": "MIT", "copyright": "2013-2024 Andrey Kucherenko" },
-    "reviewed": "28d2236026990badcabbd3ae3f73171b78cf77b1",
+    "reviewed": "45390947bd3c77ed2c0a9a5863852197505a6821",
     "category": "Workflow",
     "skills": [
       {
@@ -223,7 +223,7 @@
     "source": "statelyai/skills",
     "author": "Stately Software, Inc.",
     "license": { "file": "LICENSE", "name": "MIT", "copyright": "2026 Stately Software, Inc." },
-    "reviewed": "b9167d86e5522e9e990eef1f3a6bf3bc9bad3435",
+    "reviewed": "b49ab4603bfe7b3ed5f050e8fb01ac95bdbeef45",
     "category": "Workflow",
     "skills": [
       {

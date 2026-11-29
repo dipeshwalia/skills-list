@@ -2,8 +2,8 @@
 
 - Original author: Stately Software, Inc.
 - Original repository: [statelyai/skills](https://github.com/statelyai/skills).
-- Original skill: [xstate-v6](https://github.com/statelyai/skills/tree/b9167d86e5522e9e990eef1f3a6bf3bc9bad3435/skills/xstate-v6).
-- Reviewed upstream revision: [`b9167d86e5522e9e990eef1f3a6bf3bc9bad3435`](https://github.com/statelyai/skills/commit/b9167d86e5522e9e990eef1f3a6bf3bc9bad3435).
+- Original skill: [xstate-v6](https://github.com/statelyai/skills/tree/b49ab4603bfe7b3ed5f050e8fb01ac95bdbeef45/skills/xstate-v6).
+- Reviewed upstream revision: [`b49ab4603bfe7b3ed5f050e8fb01ac95bdbeef45`](https://github.com/statelyai/skills/commit/b49ab4603bfe7b3ed5f050e8fb01ac95bdbeef45).
 - License: MIT; copyright (c) 2026 Stately Software, Inc. The complete notice is copied verbatim in [LICENSE.upstream](LICENSE.upstream).
 
 Original instructions, supporting resources, and invocation metadata are preserved. Local additions are this provenance file and `LICENSE.upstream`.

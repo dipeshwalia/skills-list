@@ -3,7 +3,7 @@
 - Original author: [Matt Pocock](https://github.com/mattpocock).
 - Original repository: [mattpocock/skills](https://github.com/mattpocock/skills).
 - Original skill: [grilling](https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling).
-- Reviewed upstream revision: [`d65391149dbb5fe76478e76fa8d5122b2aa5a70e`](https://github.com/mattpocock/skills/tree/d65391149dbb5fe76478e76fa8d5122b2aa5a70e/skills/productivity/grilling).
+- Reviewed upstream revision: [`255351f0a1d3a3a1b6fcf87200c1110f5e8c5777`](https://github.com/mattpocock/skills/tree/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/productivity/grilling).
 - Original copyright: Copyright (c) 2026 Matt Pocock.
 - License: MIT; the complete original notice is in [LICENSE.upstream](LICENSE.upstream).
 
