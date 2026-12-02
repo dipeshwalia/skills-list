@@ -1,7 +1,7 @@
 interface:
   display_name: "Diagrams"
   short_description: "Create and maintain diagrams in Excalidraw+"
-  default_prompt: "Use $workflow-diagrams to create or update an editable diagram in Excalidraw+ and verify the saved result."
+  default_prompt: "Use $workflow-diagrams to diagram the subject of this conversation, using relevant project context, and create or update the editable result in Excalidraw+."
 dependencies:
   tools:
     - type: "mcp"

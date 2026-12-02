@@ -1,6 +1,6 @@
 ---
 name: workflow-diagrams
-description: Create, find, edit, export, and maintain diagrams with Excalidraw+ as the default workspace. Use for architecture maps, process flows, sequence or data diagrams, visual explanations, Excalidraw connection setup, and keeping saved diagrams aligned with source changes. Route executable statecharts and invariant checks to Stately; honor an explicitly requested provider or format.
+description: Create, find, edit, export, and maintain diagrams from the current conversation and project context, with Excalidraw+ as the default workspace. Use for architecture maps, process flows, sequence or data diagrams, visual explanations, Excalidraw connection setup, and keeping saved diagrams aligned with source changes. Route executable statecharts and invariant checks to Stately; honor an explicitly requested provider or format.
 ---
 
 # Diagrams
@@ -8,6 +8,27 @@ description: Create, find, edit, export, and maintain diagrams with Excalidraw+ 
 Use Excalidraw+ for ordinary diagrams and their saved, editable source. This
 skill coordinates provider selection, connection, creation, revisions, and
 maintenance. It does not run a background watcher.
+
+## Start from the current context
+
+A bare `$workflow-diagrams` invocation means: diagram what we are working on.
+Use the latest concrete user intent, the conversation's active subject and
+decisions, and relevant supplied or selected artifacts to choose the subject.
+Use the active project's code and documentation as evidence where relevant;
+the working directory alone does not override the conversation's subject.
+
+If the conversation is revising an existing diagram, continue that revision.
+Otherwise choose one useful diagram that explains the active subject, infer
+its audience and level of detail, briefly state what you will draw, and proceed
+through creation and verification. Acknowledging that the skill loaded is not
+the requested result. Requests specifically to configure, debug, or edit the
+skill itself remain those tasks.
+
+When the conversation supplies too little context, inspect the available
+project overview and task-relevant files before asking. Ask a focused question
+only if no useful subject emerges or materially different subjects remain
+equally plausible. Name those alternatives using the context you found, rather
+than asking the user to repeat an already established subject.
 
 ## Choose the provider
 
@@ -44,11 +65,10 @@ does not justify moving the drawing to a public provider.
 
 ## Create or revise
 
-1. Identify the question the diagram should answer and its source of truth:
-   supplied content, an existing drawing, a model, or specific code and docs.
-   For code-derived diagrams, inspect the relevant paths and distinguish observed
-   behavior from assumptions. Infer audience and detail from context; ask only
-   when the choice would materially change the drawing.
+1. Ground the chosen subject in its source of truth: supplied content, an
+   existing drawing, a model, or specific code and docs. For code-derived
+   diagrams, inspect the relevant paths and distinguish observed behavior from
+   assumptions.
 2. Resolve an existing scene from its exact link or saved identifier. Otherwise
    search the intended collection and follow pagination before declaring it
    absent. Similar titles are candidates, not proof of identity. Read the scene
