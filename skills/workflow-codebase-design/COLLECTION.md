@@ -13,6 +13,7 @@ Use these names when the imported instructions refer to another selected skill:
 | `code-review` | `/workflow-code-review` |
 | `codebase-design` | `/workflow-codebase-design` |
 | `council` | `/t3-council` |
+| `diagrams` | `/workflow-diagrams` |
 | `domain-modeling` | `/workflow-domain-modeling` |
 | `dry-refactoring` | `/workflow-dry-refactoring` |
 | `file-pr` | `/t3-file-pr` |

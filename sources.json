@@ -8,6 +8,12 @@
     "category": "Workflow",
     "skills": [
       {
+        "name": "diagrams",
+        "purpose": "Create and maintain diagrams in Excalidraw+, with MCP sign-in and Stately for executable statecharts.",
+        "role": "requested",
+        "requires": ["stately"]
+      },
+      {
         "name": "ask-neon",
         "purpose": "Ask Gemini Neon with xhigh reasoning through Antigravity CLI."
       }

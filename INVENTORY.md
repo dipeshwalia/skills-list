@@ -28,6 +28,7 @@ The source repositories remain Git subtrees so upstream updates can merge with l
 
 | Category | Invocation / original skill | Purpose | Original author and source | Package |
 | --- | --- | --- | --- | --- |
+| Workflow | `/workflow-diagrams` / `diagrams` | Create and maintain diagrams in Excalidraw+, with MCP sign-in and Stately for executable statecharts. | [Dipesh Walia · original](https://github.com/dipeshwalia/skills-list/tree/HEAD/skills/workflow-diagrams) | [SKILL.md](skills/workflow-diagrams/SKILL.md) |
 | Workflow | `/workflow-ask-neon` / `ask-neon` | Ask Gemini Neon with xhigh reasoning through Antigravity CLI. | [Dipesh Walia · original](https://github.com/dipeshwalia/skills-list/tree/HEAD/skills/workflow-ask-neon) | [SKILL.md](skills/workflow-ask-neon/SKILL.md) |
 | Workflow | `/workflow-grill-with-docs` / `grill-with-docs` | Interview a design while building its domain documentation. | [Matt Pocock · original](https://github.com/mattpocock/skills/tree/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/grill-with-docs) | [SKILL.md](skills/workflow-grill-with-docs/SKILL.md) |
 | Workflow | `/workflow-wayfinder` / `wayfinder` | Plan a large effort through linked decision tickets. | [Matt Pocock · original](https://github.com/mattpocock/skills/tree/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/wayfinder) | [SKILL.md](skills/workflow-wayfinder/SKILL.md) |
@@ -92,6 +93,7 @@ The builder rejects a selection that leaves out a required companion. Recommenda
 
 | Skill | Requires (enforced) | Recommends (optional) |
 | --- | --- | --- |
+| `diagrams` | `stately` | — |
 | `grill-with-docs` | `grilling`, `domain-modeling` | — |
 | `wayfinder` | `grilling`, `domain-modeling`, `research`, `prototype`, `setup-matt-pocock-skills` | — |
 | `to-tickets` | `setup-matt-pocock-skills` | — |

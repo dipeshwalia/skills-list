@@ -10,6 +10,7 @@ These folders contain the actual installable packages. The tables below are gene
 
 | Invocation | Original skill | Purpose | Original source |
 | --- | --- | --- | --- |
+| [`/workflow-diagrams`](workflow-diagrams/SKILL.md) | `diagrams` | Create and maintain diagrams in Excalidraw+, with MCP sign-in and Stately for executable statecharts. | [Dipesh Walia · original](https://github.com/dipeshwalia/skills-list/tree/HEAD/skills/workflow-diagrams) |
 | [`/workflow-ask-neon`](workflow-ask-neon/SKILL.md) | `ask-neon` | Ask Gemini Neon with xhigh reasoning through Antigravity CLI. | [Dipesh Walia · original](https://github.com/dipeshwalia/skills-list/tree/HEAD/skills/workflow-ask-neon) |
 | [`/workflow-grill-with-docs`](workflow-grill-with-docs/SKILL.md) | `grill-with-docs` | Interview a design while building its domain documentation. | [Matt Pocock · original](https://github.com/mattpocock/skills/tree/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/grill-with-docs) |
 | [`/workflow-wayfinder`](workflow-wayfinder/SKILL.md) | `wayfinder` | Plan a large effort through linked decision tickets. | [Matt Pocock · original](https://github.com/mattpocock/skills/tree/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/wayfinder) |
