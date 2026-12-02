@@ -1,0 +1,21 @@
+skills/workflow-diagrams/agents/openai.yaml
+  s_8532dc0be0dd6d::t_319ac58d9a2a90 4
+skills/workflow-diagrams/SKILL.md
+  s_8532dc0be0dd6d::t_319ac58d9a2a90 3,12-32,68-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dc33b9e40b8d00d0f6a7a83ece9bfa36d6e72085",
+  "prompts": {},
+  "sessions": {
+    "s_8532dc0be0dd6d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23746-4425-7413-a66a-a743d54067ec",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dipesh <dipesh.walia@b-yond.com>"
+    }
+  }
+}
