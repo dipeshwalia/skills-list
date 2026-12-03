@@ -1,103 +1,116 @@
-# Connect Excalidraw+
+# Excalidraw CLI access
 
-Verified against the official documentation on 2026-12-02. Discover the current
-host capabilities and tool schemas at use time; recheck the linked docs if
-authentication or tool behavior differs.
+Use the official `@excalidraw/cli` package. The CLI calls Excalidraw+ MCP using
+its own login, so agents with shell access do not need separate harness MCP
+configuration. This guide was reviewed on 2026-12-02; use installed command help
+and current schemas when details differ.
 
-## Select the right endpoint
+## Install once
 
-| Service | Endpoint | Use |
-| --- | --- | --- |
-| Excalidraw+ | `https://api.excalidraw.com/api/v1/mcp` | Saved workspace diagrams; OAuth or API key |
-| Open-source Excalidraw MCP App | `https://mcp.excalidraw.com` | Diagram views; separate from Excalidraw+ workspace access |
-
-Sources: [Excalidraw+ MCP](https://plus.excalidraw.com/docs/mcp) and the
-[official open-source server](https://github.com/excalidraw/excalidraw-mcp).
-Choose the first endpoint for this skill's default workflow. The open-source
-server's checkpoints and export links are not Excalidraw+ workspace saves.
-
-## Reuse or connect
-
-1. Search available tools for Excalidraw. If the host has a plugin directory,
-   look there before saying no integration exists. Inspect the selected
-   connection's endpoint and capabilities without printing credentials.
-2. Try a read of the supplied scene or intended collection. A successful read
-   establishes access to that target. If several connections exist, retain the
-   one that can read it; never replace another workspace's connection to guess
-   at access.
-3. For a missing connection, use the host's supported MCP setup. For an expired
-   OAuth connection, start its sign-in flow once. The user completes account
-   sign-in, workspace selection, and consent. If browser automation is in use,
-   invoke its manual-takeover mechanism before asking the user to act there.
-   Wait for the user to return control before continuing browser work.
-4. Refresh the tool catalog after connection, then repeat the target read.
-   Verify write capability from the available tools and permissions; do not
-   create a throwaway scene solely to test access.
-
-OAuth is scoped to a selected workspace and the user's role. It exposes drawing
-tools, while administrative tools need an API key. MCP OAuth uses Client ID
-Metadata Documents rather than dynamic client registration. See
-[auth and permissions](https://plus.excalidraw.com/docs/mcp/auth-and-permissions).
-
-## Codex setup
-
-Inspect `codex mcp --help` and configured server names first. Reuse a matching
-entry. For a new connection, choose an unused name, such as `excalidraw-plus`:
+Check for an existing installation and its MCP support:
 
 ```sh
-codex mcp add excalidraw-plus --url https://api.excalidraw.com/api/v1/mcp
+excalidraw --version
+excalidraw mcp --help
 ```
 
-If adding it did not complete authentication, or an existing OAuth connection
-needs sign-in:
+For a missing CLI, check `node --version`; the package requires Node.js 22 or
+newer. Install from the official npm package using the user's package manager:
 
 ```sh
-codex mcp login excalidraw-plus
+npm install -g @excalidraw/cli
 ```
 
-Use the actual configured name in later commands. OAuth should reuse the host's
-stored credentials on subsequent tasks. Configuring the server does not guarantee
-that this chat immediately gains its tools: refresh through the supported host
-mechanism, or state that a new session is needed. Do not claim connection until
-a provider read succeeds.
+For an older installation missing `mcp`, use `excalidraw update`, then recheck
+help. Respect host installation permissions and project runtime constraints.
+An existing compatible CLI needs no update on each task. See the
+[official CLI](https://github.com/excalidraw/cli) and
+[installation guide](https://plus.excalidraw.com/docs/cli).
 
-These commands configure the MCP client, not the skill package. A skill's
-`agents/openai.yaml` dependency advertises the server but does not perform setup
-or consent. Instructions for other hosts are in the official
-[getting-started guide](https://plus.excalidraw.com/docs/mcp/getting-started).
+## Reuse the login
 
-## API-key fallback
-
-Prefer OAuth for interactive work. If the client lacks compatible OAuth, use a
-key supplied through the host's secret mechanism. A personal key acts as its
-user; a workspace key cannot access that user's private collection. A collection
-key can restrict work to selected collections. See
-[API authentication](https://plus.excalidraw.com/docs/api/authentication).
-
-For Codex versions exposing `--bearer-token-env-var`, a new key-based connection
-can refer to an environment variable rather than embedding the key:
+For hosted work, run `excalidraw whoami` first. Reuse a working login for the
+intended workspace. If authentication is missing or expired, start:
 
 ```sh
-codex mcp add excalidraw-plus --url 'https://api.excalidraw.com/api/v1/mcp?toolsets=drawing' --bearer-token-env-var EXCALIDRAW_API_KEY
+excalidraw login --web
 ```
 
-This variant expects the raw token in `EXCALIDRAW_API_KEY`; the client supplies
-the Bearer scheme. Ensure it is available to the process running the MCP client.
-Do not overwrite an OAuth entry with this alternative or ask for keys in chat.
-Keep tokens out of the repository, command arguments, logs, and diagram index.
-An Excalidraw CLI login and a browser session do not establish MCP authorization.
+The user completes sign-in, workspace selection, and consent in the browser.
+When controlling that browser, use the host's manual-takeover mechanism before
+asking the user to act. Resume after control returns, run `whoami` again, and
+verify the requested scene or collection with a read. For a skill-editing or
+setup-exploration request, complete the instructions without requiring live
+account access.
+
+The saved login is scoped to the API origin and local user configuration; it
+is not automatically available on another machine, in a container, or under a
+different OS user. The CLI refreshes its browser login. Existing harness OAuth
+credentials are separate: do not copy tokens out of a harness or assume its
+login proves CLI access. Leave existing harness connections in place unless
+their removal is requested.
+
+`whoami` reports the credential source. An `EXCALIDRAW_API_KEY` environment
+override takes precedence over a saved login; diagnose a wrong workspace
+without printing the key. For headless environments, use a key provided through
+the host's secret mechanism. Keep credentials out of chat, command arguments,
+the repository, and diagram records. See
+[CLI configuration](https://plus.excalidraw.com/docs/cli/configuration).
+
+## Discover and call MCP tools
+
+```sh
+excalidraw mcp instructions
+excalidraw mcp tools --output table
+excalidraw mcp schema create_mermaid_diagram
+excalidraw mcp call create_mermaid_diagram --args-file /absolute/run/diagram.json
+```
+
+Build the argument file from the returned schema and the intended destination.
+Use the same pattern for reads, edits, format guides, and layout checks.
+Tool visibility reflects the CLI login's permissions. Read the server
+instructions once per conversation and reuse schemas while unchanged.
+
+For a preview, inspect `take_screenshot` and put its arguments in a file:
+
+```sh
+excalidraw mcp call take_screenshot --args-file /absolute/run/screenshot.json --out /absolute/run/diagram.png
+```
+
+Inspect the saved image. Without `--out`, image results go to a temporary file
+whose path is reported on stderr. A write followed by `screenshotError` has
+already changed the scene: retry the screenshot, not the write. Check saved
+state before retrying any ambiguous write failure. See the
+[CLI MCP guide](https://github.com/excalidraw/cli/blob/master/docs/mcp.md).
+
+## Local files and exports
+
+Use native CLI commands when they directly fit the task:
+
+```sh
+excalidraw mermaid /absolute/run/flow.mmd --out /absolute/run/flow.excalidraw
+excalidraw render /absolute/run/flow.excalidraw --out /absolute/run/flow.png
+excalidraw scenes render SCENE_ID --out /absolute/run/scene.png
+```
+
+Local `mermaid` and `render` work without an account; rendering uses a supported
+installed browser. Hosted scene commands use the CLI login. Keep local-only
+requests local. For portable exports, check command help for image assets and
+format options, and reopen or inspect the resulting file as appropriate.
+
+For lists, inspect pagination options before deciding an object is missing.
+Keep machine-readable output separate from stderr diagnostics. See
+[scripting and agents](https://plus.excalidraw.com/docs/cli/scripting).
 
 ## Recover within scope
 
-| Result | Next step |
-| --- | --- |
-| `401` | Reconnect OAuth once, or have the user refresh the configured key. Repeated failure needs investigation, not a login loop. |
-| `403` or missing write tool | Check destination and permissions. Report the missing access; preserve the draft. |
-| `404` on a supplied ID | Check the selected workspace and connection; restricted access can conceal the object. Do not create a replacement on that evidence alone. |
-| `429` | Honor the server's retry delay. |
-| `5xx` or timeout | Preserve credentials. For a write, inspect saved state before retrying. |
-| Unsupported OAuth registration | Check client support for CIMD, or use the API-key fallback. |
-
-When access remains blocked, continue preparing local content that does not
-depend on remote reads. Report the precise pending step; never substitute a
-public upload for a private workspace save.
+- For an authentication failure, reconnect once and verify. Repeated failure
+  needs diagnosis rather than a login loop.
+- For denied access or a missing write tool, verify the workspace and report
+  the missing permission. A missing scene can also mean restricted access;
+  preserve the draft instead of creating a replacement on that evidence alone.
+- Honor rate-limit delays. Preserve credentials during service errors, and
+  inspect saved state before retrying a timed-out write.
+- If installation or sign-in is blocked, continue preparing content independent
+  of remote reads and report the pending step. Use an already connected MCP
+  integration only when the CLI cannot run and destination access is verified.

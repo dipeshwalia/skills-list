@@ -1,13 +1,15 @@
 ---
 name: workflow-diagrams
-description: Create, find, edit, export, and maintain diagrams from the current conversation and project context, with Excalidraw+ as the default workspace. Use for architecture maps, process flows, sequence or data diagrams, visual explanations, Excalidraw connection setup, and keeping saved diagrams aligned with source changes. Route executable statecharts and invariant checks to Stately; honor an explicitly requested provider or format.
+description: Create, find, edit, export, and maintain diagrams from the current conversation and project context through the Excalidraw CLI, with Excalidraw+ as the default workspace. Use for architecture maps, process flows, sequence or data diagrams, visual explanations, Excalidraw setup, and keeping saved diagrams aligned with source changes. Route executable statecharts and invariant checks to Stately; honor an explicitly requested provider or format.
 ---
 
 # Diagrams
 
-Use Excalidraw+ for ordinary diagrams and their saved, editable source. This
-skill coordinates provider selection, connection, creation, revisions, and
-maintenance. It does not run a background watcher.
+Use the `excalidraw` CLI for ordinary diagrams and their saved, editable source
+in Excalidraw+. Its `mcp` commands provide the drawing tools through one CLI
+login shared by agents running under the same local user and configuration.
+This skill coordinates provider selection, connection, creation, revisions,
+and maintenance. It does not run a background watcher.
 
 ## Start from the current context
 
@@ -45,23 +47,31 @@ than asking the user to repeat an already established subject.
   format or environment. For data plots, slide decks, or product UI, use the
   relevant task workflow rather than treating everything visual as a diagram.
 
-## Establish the connection
+## Use the CLI
 
-Discover the available Excalidraw tools and their current schemas. Reuse the
-connection that can read the target scene. Verify access with a narrow read;
-a configured server or a signed-in browser alone does not prove MCP access.
+Prefer the CLI even when the harness exposes Excalidraw MCP tools. Check
+`excalidraw --version` and `excalidraw mcp --help`, then use
+`excalidraw whoami` to verify the active identity and workspace for hosted work.
+For installation, login, command examples, or recovery, read
+[connection.md](references/connection.md). Local conversion and rendering need
+no login.
 
-When the service is missing, expired, or denied, read
-[connection.md](references/connection.md). Start the supported connection or
-sign-in flow as part of an authorized Excalidraw task. Pause only for a required
-user sign-in, consent, workspace choice, or host permission. Resume the pending
-diagram task after verifying access. For exploration or a local-only task,
-describe setup without changing account or host configuration.
+Read `excalidraw mcp instructions` once per conversation, then discover operations
+with `excalidraw mcp tools`. Inspect only the needed definitions with
+`excalidraw mcp schema <tool>`. Execute them with
+`excalidraw mcp call <tool> --args-file <file.json>` using the current schema.
+Keep quoted or multiline drawing content in a JSON file rather than shell
+arguments. Inspect the command's exit status and result before continuing.
 
 Use the selected workspace and collection from the request, existing scene, or
 project record. Ask for the destination only if it remains ambiguous. A private
-destination must be verified as supported by this connection. An access failure
-does not justify moving the drawing to a public provider.
+destination must be verified as supported by this login. Confirm access with a
+narrow read of the target scene or collection before updating it.
+
+If the host cannot execute the CLI, use an already connected Excalidraw+ MCP
+integration with equivalent capabilities and verified destination access. Set
+up a harness-specific connection only when explicitly requested. An access
+failure does not justify moving the drawing to a public provider.
 
 ## Create or revise
 

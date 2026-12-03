@@ -9,7 +9,7 @@
     "skills": [
       {
         "name": "diagrams",
-        "purpose": "Create and maintain diagrams in Excalidraw+, with MCP sign-in and Stately for executable statecharts.",
+        "purpose": "Create and maintain Excalidraw+ diagrams through the CLI, with Stately for executable statecharts.",
         "role": "requested",
         "requires": ["stately"]
       },

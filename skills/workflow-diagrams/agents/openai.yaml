@@ -1,11 +1,4 @@
 interface:
   display_name: "Diagrams"
-  short_description: "Create and maintain diagrams in Excalidraw+"
-  default_prompt: "Use $workflow-diagrams to diagram the subject of this conversation, using relevant project context, and create or update the editable result in Excalidraw+."
-dependencies:
-  tools:
-    - type: "mcp"
-      value: "excalidraw-plus"
-      description: "Excalidraw+ workspace diagrams with OAuth sign-in"
-      transport: "streamable_http"
-      url: "https://api.excalidraw.com/api/v1/mcp"
+  short_description: "Diagram current context with the Excalidraw CLI"
+  default_prompt: "Use $workflow-diagrams to diagram the subject of this conversation, using relevant project context and the Excalidraw CLI to create or update the editable result."
