@@ -1,0 +1,19 @@
+skills/workflow-diagrams/SKILL.md
+  s_8532dc0be0dd6d::t_94b05cfdf4c4c7 76-133,154-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c40d7dd73870540adeaf2c129ad4b462411604bd",
+  "prompts": {},
+  "sessions": {
+    "s_8532dc0be0dd6d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23746-4425-7413-a66a-a743d54067ec",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dipesh <dipesh.walia@b-yond.com>"
+    }
+  }
+}
