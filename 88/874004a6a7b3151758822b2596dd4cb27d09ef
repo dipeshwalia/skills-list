@@ -1,0 +1,29 @@
+skills/workflow-diagrams/SKILL.md
+  s_8532dc0be0dd6d::t_7a5ad5d0b0f9c9 3,8-12,50,52-57,59-64,68-74
+skills/workflow-diagrams/agents/openai.yaml
+  s_8532dc0be0dd6d::t_7a5ad5d0b0f9c9 3-4
+skills/workflow-diagrams/references/connection.md
+  s_8532dc0be0dd6d::t_078b058bca54fa 1-10,13-14,17-18,21,24-28,30,32-33,35-37,39-60,63-66,69-103,107-116
+skills/README.md
+  s_8532dc0be0dd6d::t_c9911e8cdacae5 13
+INVENTORY.md
+  s_8532dc0be0dd6d::t_c9911e8cdacae5 31
+sources.json
+  s_8532dc0be0dd6d::t_7a5ad5d0b0f9c9 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "88874004a6a7b3151758822b2596dd4cb27d09ef",
+  "prompts": {},
+  "sessions": {
+    "s_8532dc0be0dd6d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23746-4425-7413-a66a-a743d54067ec",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dipesh <dipesh.walia@b-yond.com>"
+    }
+  }
+}
