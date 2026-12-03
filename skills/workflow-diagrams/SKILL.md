@@ -73,6 +73,64 @@ integration with equivalent capabilities and verified destination access. Set
 up a harness-specific connection only when explicitly requested. An access
 failure does not justify moving the drawing to a public provider.
 
+## Typography and legibility
+
+Apply these rules to new diagrams and to text being revised. Follow an explicit
+style reference; for a targeted edit, match the existing diagram's typography
+unless a broader restyle is requested.
+
+- **Choose a coherent font system.** Default to Nunito (`fontFamily: 6`) for
+  clean technical diagrams. Use `style: "clean"` with diagram generators that
+  support it. Use Excalifont (`5`) for an intentional sketch style and Comic
+  Shanns (`8`) only for code, paths, or identifiers. Use one family for prose
+  and at most one additional family for code. Keep titles in the prose family;
+  a decorative display face needs an explicit visual reason.
+- **Use supported typography.** Verify family values and fields against the
+  current format guide and tool schema. For a requested custom font, discover
+  it through `search_fonts` when available and verify its glyph coverage and
+  support in the intended renderer. Set font choices explicitly; do not rely
+  on a browser's default font or invent CSS weight/tracking fields the tool
+  does not support. Use size and spacing for hierarchy when weights are absent.
+
+Use this default scale for a diagram displayed at approximately 1200 px wide.
+These are scene-unit starting values; check the resulting on-screen sizes.
+Use only the roles the diagram needs and keep equivalent roles consistent.
+
+| Role | Default size |
+| --- | --- |
+| Main title | 32 |
+| Group or section heading | 24 |
+| Node label or body | 20 |
+| Edge label | 18 |
+| Secondary note or source | 16 |
+
+- **Keep text readable.** Text must remain at least 16 px at the intended
+  display size. Shorten labels, enlarge boxes, or split a dense diagram into
+  frames before shrinking text. Increasing PNG resolution does not fix small
+  text when the image is displayed at the same width.
+- **Give text room.** Aim for one or two lines per node. Put longer explanations
+  in adjacent notes. Use 16–24 scene units of padding around 20-unit body text,
+  with consistent insets on comparable shapes. Use the font's native line
+  height and remeasure after changes to text, size, or family. Widen or reflow
+  containers when labels collide or wrap awkwardly.
+- **Align and phrase consistently.** Use sentence case while preserving proper
+  names, acronyms, and exact code identifiers. Center short node labels; left
+  align multiline explanations. Keep edge labels horizontal and clear of lines
+  and arrowheads. Use a shared alignment for labels serving the same role.
+- **Use contrast deliberately.** Text needs at least 4.5:1 contrast against its
+  actual background. Default to `#1e1e1e` on pale fills and `#343a40` for secondary
+  text; use a suitable light text color on dark fills. Set label text color
+  separately from a pale or colored shape outline. Measure uncertain color
+  combinations, including the final background of transparent exports.
+
+For generated content, inspect the saved text and correct font, size, or label
+color through supported edits before delivery. Prefer the `label` helper for
+bound text so the provider remeasures and preserves its relationship to the
+shape. Any font substitution, missing glyph, clipped line, unreadable caption,
+or inconsistent role size is a defect to fix or explicitly report. Inspect the
+actual preview and each requested export; font settings alone do not prove
+that the final renderer used them.
+
 ## Create or revise
 
 1. Ground the chosen subject in its source of truth: supplied content, an
@@ -93,7 +151,8 @@ failure does not justify moving the drawing to a public provider.
    regenerating. Excalidraw's `replaceDiagramId` rebuilds that diagram and
    discards manual edits within it: use focused edits, reconcile those edits,
    or create a clearly identified revision when replacement would lose work.
-5. Inspect write results, warnings, and the saved content. Render a preview and
+5. Inspect write results, warnings, and the saved content, including the
+   typography rules above. Render a preview at the intended display size and
    check labels, direction, grouping, legibility, clipping, and the requested
    change. Correct defects, then inspect the revised output. A successful write
    alone establishes persistence, not visual correctness.
