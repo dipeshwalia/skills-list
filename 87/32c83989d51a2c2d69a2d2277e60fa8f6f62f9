@@ -1,0 +1,19 @@
+upstreams.json
+  s_e456711f64593f::t_09d9fe7eacee5c 33-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8732c83989d51a2c2d69a2d2277e60fa8f6f62f9",
+  "prompts": {},
+  "sessions": {
+    "s_e456711f64593f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24beb-6bb8-7073-bac9-d218bd57326c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dipesh <dipesh.walia@b-yond.com>"
+    }
+  }
+}
