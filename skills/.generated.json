@@ -2,7 +2,7 @@
   "files": {
     "skills/t3-babysit-pr/COLLECTION.md": {
       "executable": false,
-      "sha256": "64f7601f5bfff95b1cf85ac5758fb2b09fa7093de59173d204ec74b1b4a9b2ea"
+      "sha256": "0fcd330369a238adf95c5ddcf3b0e6fa166e3859ce033d5f566888e2671a3b40"
     },
     "skills/t3-babysit-pr/LICENSE.upstream": {
       "executable": false,
@@ -22,7 +22,7 @@
     },
     "skills/t3-council/COLLECTION.md": {
       "executable": false,
-      "sha256": "0ff1bf74fbfce389f5e41bc21e5851496eb77ac30431708bccba9700c71c1ed3"
+      "sha256": "38fd7973ca43695e4c2c9d86b2c3aa61e15f5253c4452b44506e81531a5aa4d3"
     },
     "skills/t3-council/LICENSE.upstream": {
       "executable": false,
@@ -38,7 +38,7 @@
     },
     "skills/t3-file-pr/COLLECTION.md": {
       "executable": false,
-      "sha256": "4ec9d39b0186ec4fd7d40beefb3ebddbc0e90c231d05567b118aec979303cc39"
+      "sha256": "7b25587fe9a4a11829eb48b971755d534d964f720a49ad701be2751c20f66a31"
     },
     "skills/t3-file-pr/LICENSE.upstream": {
       "executable": false,
@@ -54,7 +54,7 @@
     },
     "skills/t3-full-send/COLLECTION.md": {
       "executable": false,
-      "sha256": "8d651f2e504e19db142069a2d7a787de1dd805c8299b12f59cc7e417afda60e6"
+      "sha256": "fba6c12d2585e87ddebdfc3efb03b1318ccf44b05ba0d6d6b4afb0e3b0042da9"
     },
     "skills/t3-full-send/LICENSE.upstream": {
       "executable": false,
@@ -74,7 +74,7 @@
     },
     "skills/t3-full-stop/COLLECTION.md": {
       "executable": false,
-      "sha256": "3de78f01e26f5c0883051e6ce1a9a4f8c028e766b5c12c89006b0e59583b8b52"
+      "sha256": "d8e3328b7639914322cc354bc34a72fdc7ad7b27d386db76c3f71fec419edced"
     },
     "skills/t3-full-stop/LICENSE.upstream": {
       "executable": false,
@@ -94,7 +94,7 @@
     },
     "skills/t3-leaving-pr-comments/COLLECTION.md": {
       "executable": false,
-      "sha256": "590fc3b9da2f659eda88e5cfa358453a0ec93bcb35e94955248ae692035a76d1"
+      "sha256": "f6a9b3dc8b6bac3cd203aa55cac37690761ca0fec636a76c4e21e428e98aae99"
     },
     "skills/t3-leaving-pr-comments/LICENSE.upstream": {
       "executable": false,
@@ -114,7 +114,7 @@
     },
     "skills/t3-modernize/COLLECTION.md": {
       "executable": false,
-      "sha256": "e70bfb5fb7ec5e92277617f068100aa839c39f68232dc7e7d4a1262ae4b171ca"
+      "sha256": "98f5230d815377e167f12a98a99556c1d6cb3b4835e23c6295d1b127544ad8a7"
     },
     "skills/t3-modernize/LICENSE.upstream": {
       "executable": false,
@@ -134,7 +134,7 @@
     },
     "skills/t3-sol-loop/COLLECTION.md": {
       "executable": false,
-      "sha256": "e76bf9e8b0d629fb1d559ab1b6b237cb21ca0b73d75a126a4d37f132750133d3"
+      "sha256": "a7cad4d120aa91e219ef65146ac41aacd1eaa863e80996ba86b11858b0020092"
     },
     "skills/t3-sol-loop/LICENSE.upstream": {
       "executable": false,
@@ -150,7 +150,7 @@
     },
     "skills/t3-takeover/COLLECTION.md": {
       "executable": false,
-      "sha256": "b5a83b986fe4b40e39c39dfa8260d2050958d3dc81d20abe2fc65fdd0644f5de"
+      "sha256": "646d3bdfa6fac0de5998983287008e5e0ce2025b48a5ae0d2700cbd105796288"
     },
     "skills/t3-takeover/LICENSE.upstream": {
       "executable": false,
@@ -166,7 +166,7 @@
     },
     "skills/workflow-code-review/COLLECTION.md": {
       "executable": false,
-      "sha256": "1b97b983eb28c5d71c7f2c5876cad9d4eb852ca50707c2ef8216178cbc84df05"
+      "sha256": "4c2bd9c7ed9d21d6f70e03cf8775c792f28647adb030394144fc7944c3a9f643"
     },
     "skills/workflow-code-review/LICENSE.upstream": {
       "executable": false,
@@ -186,7 +186,7 @@
     },
     "skills/workflow-codebase-design/COLLECTION.md": {
       "executable": false,
-      "sha256": "91774c304236d367c0ee6f805064f629fa04a82da2176ea82a961a291e8a4f2b"
+      "sha256": "db146b3255408ca1f867c6e5a1fdd72e18d01d98855e39bce257f9ee6aa37661"
     },
     "skills/workflow-codebase-design/DEEPENING.md": {
       "executable": false,
@@ -218,7 +218,7 @@
     },
     "skills/workflow-domain-modeling/COLLECTION.md": {
       "executable": false,
-      "sha256": "f6efec6b9c441b6d4c727ebd6b293f133e4e6a6ef1c7ed00687d9ea41e25f7fd"
+      "sha256": "611c93849baeee7aac862a96deac381184979ea0aa633bf3a58ac5a99d6b0e42"
     },
     "skills/workflow-domain-modeling/GLOSSARY-FORMAT.md": {
       "executable": false,
@@ -242,7 +242,7 @@
     },
     "skills/workflow-dry-refactoring/COLLECTION.md": {
       "executable": false,
-      "sha256": "f1d09ef96e2a240bfc4ff43dc5b3bea297677623399b8435096f398ddc026e64"
+      "sha256": "0f492e09bb44bc1860ee0edab7d65629ee0343094d1fe449acf1069250e05fb5"
     },
     "skills/workflow-dry-refactoring/LICENSE.upstream": {
       "executable": false,
@@ -258,7 +258,7 @@
     },
     "skills/workflow-grill-me/COLLECTION.md": {
       "executable": false,
-      "sha256": "46bf55d08128ee0ef524f0d17acab642034da519cd7074a3591638c17fda19c4"
+      "sha256": "414f589b7d58d07c5b1b69c64d5fd22da4caaa3560f169729ab740fe608e6a4b"
     },
     "skills/workflow-grill-me/LICENSE.upstream": {
       "executable": false,
@@ -278,7 +278,7 @@
     },
     "skills/workflow-grill-with-docs/COLLECTION.md": {
       "executable": false,
-      "sha256": "72f98f40d9a9e8268888398428911ede3bfb74b44ac3adcd12eecc15b507947c"
+      "sha256": "f926f2755044b32e86c7ad85ea92db259e66843f8a2787c20a7800bdb22dd8ae"
     },
     "skills/workflow-grill-with-docs/LICENSE.upstream": {
       "executable": false,
@@ -298,7 +298,7 @@
     },
     "skills/workflow-grilling/COLLECTION.md": {
       "executable": false,
-      "sha256": "63c8f20cee1e8abbb8513795289e80228b8251c22103acbb5cf200522377470c"
+      "sha256": "3c073381f42e8a4ad5141347eeb783e0f1ec9e3e1da51e423c7e917f3a731dd7"
     },
     "skills/workflow-grilling/LICENSE.upstream": {
       "executable": false,
@@ -318,7 +318,7 @@
     },
     "skills/workflow-handoff/COLLECTION.md": {
       "executable": false,
-      "sha256": "f03b3a1e551f113c59d181794f2d864b4e6e818441f26f786edfa967e0ace2fe"
+      "sha256": "c1789eafcd9b3b3bfd1324697a0e0e9047e941d32d8c4abc36e9b4deca9447c2"
     },
     "skills/workflow-handoff/LICENSE.upstream": {
       "executable": false,
@@ -338,7 +338,7 @@
     },
     "skills/workflow-how/COLLECTION.md": {
       "executable": false,
-      "sha256": "b6c60218d37b428b2dc7ca7efa91b3f4284f02deea6b85e3d05194e63c1b8091"
+      "sha256": "2dca755e9d1901003029464929530d31647bd3cfb0e3c157ba503fec62bb3201"
     },
     "skills/workflow-how/LICENSE.upstream": {
       "executable": false,
@@ -354,7 +354,7 @@
     },
     "skills/workflow-implement-spec/COLLECTION.md": {
       "executable": false,
-      "sha256": "25b79161ef6f36b36771c3b7c0d69a30b489fdc8fc37d8677585688b0976e9f1"
+      "sha256": "c06682b5855454777db78b375676f3817758b09cfc8512fbe9c7afe4958cdc8f"
     },
     "skills/workflow-implement-spec/LICENSE.upstream": {
       "executable": false,
@@ -374,7 +374,7 @@
     },
     "skills/workflow-improve/COLLECTION.md": {
       "executable": false,
-      "sha256": "76f72d067bf472305c8ad346e237e8b73caf52a5bd92381ec03fb976c5a5047f"
+      "sha256": "28ed2d99117000250d75d7e0a2aa5dd03a9b647b881b0f5f8e79f0baff7ea335"
     },
     "skills/workflow-improve/LICENSE.upstream": {
       "executable": false,
@@ -402,7 +402,7 @@
     },
     "skills/workflow-jscpd/COLLECTION.md": {
       "executable": false,
-      "sha256": "53c6a3f07067b35cfd20924fea61c7110a42408fb312874223b7a96dbe43e169"
+      "sha256": "e14ce1d82bc7f4f70691cfafd37acf9a41df657b59cc30a4a795bf32c8b44007"
     },
     "skills/workflow-jscpd/LICENSE.upstream": {
       "executable": false,
@@ -418,7 +418,7 @@
     },
     "skills/workflow-prototype/COLLECTION.md": {
       "executable": false,
-      "sha256": "a66bcd7fbfa10719778657ef2f81b8d268a753791b508d4be6280c6cb3aedd6d"
+      "sha256": "2cab0d1175a304a635d870b494e552e52b1481cd88f552364bf90d8d81557f46"
     },
     "skills/workflow-prototype/LICENSE.upstream": {
       "executable": false,
@@ -446,7 +446,7 @@
     },
     "skills/workflow-research/COLLECTION.md": {
       "executable": false,
-      "sha256": "f23cbc1870394bbea916791b13332bbdba5c8e1e179ec9f6a2af28b298d0890e"
+      "sha256": "ec0e2c8e86ba2395a452e1fb1718e9e5a68c990593d8b50c1841b356342a5305"
     },
     "skills/workflow-research/LICENSE.upstream": {
       "executable": false,
@@ -466,7 +466,7 @@
     },
     "skills/workflow-setup-matt-pocock-skills/COLLECTION.md": {
       "executable": false,
-      "sha256": "98c75e700de98ee9cf48f02d0844b82bbcbabbc80dec62bde2c9e9f35e9596a9"
+      "sha256": "3020eb265bdfa839d03973b9a0711d6b07b33132ab2052145d88afc162ce43b4"
     },
     "skills/workflow-setup-matt-pocock-skills/LICENSE.upstream": {
       "executable": false,
@@ -506,7 +506,7 @@
     },
     "skills/workflow-state-management/COLLECTION.md": {
       "executable": false,
-      "sha256": "80627828853a63edca69082af47af9493b28babfad7ebc444141de7e2574e57d"
+      "sha256": "ddc5f4c9e627237cf6eaa66b2a1c084974754ea87a938869937c988e06f18eea"
     },
     "skills/workflow-state-management/LICENSE.upstream": {
       "executable": false,
@@ -554,7 +554,7 @@
     },
     "skills/workflow-statechart/COLLECTION.md": {
       "executable": false,
-      "sha256": "2a5c1b77cac09e7b500442e47a0d09ffd8cb4cd14f88952cc043e1969cb7b503"
+      "sha256": "e189a405542ea63fb09ef3308e8021bfe09dcc715de288a92b26838197222057"
     },
     "skills/workflow-statechart/LICENSE.upstream": {
       "executable": false,
@@ -786,7 +786,7 @@
     },
     "skills/workflow-stately/COLLECTION.md": {
       "executable": false,
-      "sha256": "db2d7a924cdc6928d4ce2d17a1fd95de33cc1d43357b7eb87880182604b9a0b7"
+      "sha256": "87b67115cd6022f520907d59fb813383a2927b55e0a7b9a51dbac9df15705a93"
     },
     "skills/workflow-stately/LICENSE.upstream": {
       "executable": false,
@@ -1118,7 +1118,7 @@
     },
     "skills/workflow-tdd/COLLECTION.md": {
       "executable": false,
-      "sha256": "30309172fd26df17dcc4f3b1effe67dcc33184510cf3e7b7d88efd793ab5b60c"
+      "sha256": "dee8a39b4e0179b3288fa1faba17b0804f46b7e6ba2ab7610931bda24481107e"
     },
     "skills/workflow-tdd/LICENSE.upstream": {
       "executable": false,
@@ -1146,7 +1146,7 @@
     },
     "skills/workflow-teach/COLLECTION.md": {
       "executable": false,
-      "sha256": "f4a922f3fd8747a25cb32e6f1799dee1719e186ec1b4d7a51777515c7a949975"
+      "sha256": "cbbea0373202efce765fd5f8e9b3a06fa45083650398ae08318528090ef1acb6"
     },
     "skills/workflow-teach/GLOSSARY-FORMAT.md": {
       "executable": false,
@@ -1182,7 +1182,7 @@
     },
     "skills/workflow-to-questionnaire/COLLECTION.md": {
       "executable": false,
-      "sha256": "8e05ebbcbfeda474f3561dde6b7f58c144c996508356db2595e6cf83ebc9455d"
+      "sha256": "63e77221ab605082dd1922b81f4fbfd27d3dc94c459880f200c5d86b1ecb5a60"
     },
     "skills/workflow-to-questionnaire/LICENSE.upstream": {
       "executable": false,
@@ -1202,7 +1202,7 @@
     },
     "skills/workflow-to-spec/COLLECTION.md": {
       "executable": false,
-      "sha256": "a0a7675d09f373e2951a03ad6a42c520e45d5bcbd5f9f16dbbad687f12566f5f"
+      "sha256": "c161171b74fbe20e7612555a0da155e84016f075b4cff61d820c5c2240f8c67c"
     },
     "skills/workflow-to-spec/LICENSE.upstream": {
       "executable": false,
@@ -1222,7 +1222,7 @@
     },
     "skills/workflow-to-tickets/COLLECTION.md": {
       "executable": false,
-      "sha256": "5447364db01b8e0500c6607811edef3ad39df151fe6a5a11a5c345d3956c4639"
+      "sha256": "3d3f85aa3399e502f98dd904fbf8a8bd8d2e38e478621b6aea370a796616c045"
     },
     "skills/workflow-to-tickets/LICENSE.upstream": {
       "executable": false,
@@ -1242,7 +1242,7 @@
     },
     "skills/workflow-wayfinder/COLLECTION.md": {
       "executable": false,
-      "sha256": "2c60b4131c563d57f8302eecbe2c897ce7f3ffe2484234185b1773c574e2d476"
+      "sha256": "269417b234bad5b29a7f73836bc0240bfdfe19dbc8c6a01f60a1bf00eb232353"
     },
     "skills/workflow-wayfinder/LICENSE.upstream": {
       "executable": false,
@@ -1262,7 +1262,7 @@
     },
     "skills/workflow-writing-for-agents/COLLECTION.md": {
       "executable": false,
-      "sha256": "bf7d2c803e89b7f6ef01a0fc5b349927899985c71d66ae28b389afb4dd9a9628"
+      "sha256": "d9dc58856eac50330f91596b71ac4244f751b78f75a0d87db8bd7957f911ab27"
     },
     "skills/workflow-writing-for-agents/LICENSE.upstream": {
       "executable": false,
@@ -1286,7 +1286,7 @@
     },
     "skills/workflow-xstate-v5/COLLECTION.md": {
       "executable": false,
-      "sha256": "b6fa69e455a725afe788a28c89577a6c6f986cd37458de69068e7a1e9058184e"
+      "sha256": "571b302c25160ac89dbb22887f51b87b422a42b42450d2eae503c98cf07a886e"
     },
     "skills/workflow-xstate-v5/LICENSE.upstream": {
       "executable": false,
@@ -1322,7 +1322,7 @@
     },
     "skills/workflow-xstate-v6/COLLECTION.md": {
       "executable": false,
-      "sha256": "39f827aeb20602843af318125fa13bd92351adbab32efc0f341dbe2dbdc1aa24"
+      "sha256": "5e04c30e6093cef04b8812d69e2c106e0c5a81ff2d9f3273ad8ac474e283376d"
     },
     "skills/workflow-xstate-v6/LICENSE.upstream": {
       "executable": false,
@@ -1338,7 +1338,7 @@
     },
     "skills/writing-i-have-adhd/COLLECTION.md": {
       "executable": false,
-      "sha256": "1d43afc74ea2d8a76edf9cc9aedd79295a4d26b7342fc606d31be01d947b84b6"
+      "sha256": "038bf5742ee271f18cecd50906a286ed68b79aa93e793b2c4e2c248b88d349eb"
     },
     "skills/writing-i-have-adhd/LICENSE.upstream": {
       "executable": false,
@@ -1362,7 +1362,7 @@
     },
     "skills/writing-readme/COLLECTION.md": {
       "executable": false,
-      "sha256": "d05360e58e418d6ac3bc76e4ef5353d02b2b0803a0655d227fc00a12453c75fc"
+      "sha256": "8ad732608422574e01feefae3afb7b68ff068807d04a4e9b6d49815aaaa90be8"
     },
     "skills/writing-readme/LICENSE.upstream": {
       "executable": false,
@@ -1382,7 +1382,7 @@
     },
     "skills/writing-simple-english/COLLECTION.md": {
       "executable": false,
-      "sha256": "dc47526b8b1b1451b3c219f222e4171c4f614204d206decfef4c3f51a7a91d27"
+      "sha256": "806b228caac7a611e875f4d3d4edd528f6bc8f81eaea0b10e3dfd00d9f8cf384"
     },
     "skills/writing-simple-english/LICENSE.upstream": {
       "executable": false,
@@ -1414,7 +1414,7 @@
     },
     "skills/writing-technical-writing/COLLECTION.md": {
       "executable": false,
-      "sha256": "f8b28a3f0fef0c21b8241c817e1332b22345a1aa3d71e9c5cee9e3d17a2616b0"
+      "sha256": "30c9386afe05328e5ba0c4d019303d64b13352a74d17ce1d87b3af58ab696d27"
     },
     "skills/writing-technical-writing/LICENSE.upstream": {
       "executable": false,
@@ -1430,7 +1430,7 @@
     },
     "skills/writing-unslop/COLLECTION.md": {
       "executable": false,
-      "sha256": "471cd315d6fefd7fcddb104246a57d316f9a5f44e21d6d11522361fcce252264"
+      "sha256": "a5f4fd4e2bd3f731c58ba6b62c4c7a528bc83ca354cfb278ae8030398e9533d2"
     },
     "skills/writing-unslop/LICENSE.upstream": {
       "executable": false,

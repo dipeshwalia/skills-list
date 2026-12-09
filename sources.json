@@ -8,6 +8,10 @@
     "category": "Workflow",
     "skills": [
       {
+        "name": "build-loe",
+        "purpose": "Build, revise, and review engineering effort estimates, staffing capacity, uncertainty, and dependencies."
+      },
+      {
         "name": "diagrams",
         "purpose": "Create and maintain Excalidraw+ diagrams through the CLI, with Stately for executable statecharts.",
         "role": "requested",

@@ -10,6 +10,7 @@ Use these names when the imported instructions refer to another selected skill:
 | --- | --- |
 | `ask-neon` | `/workflow-ask-neon` |
 | `babysit-pr` | `/t3-babysit-pr` |
+| `build-loe` | `/workflow-build-loe` |
 | `code-review` | `/workflow-code-review` |
 | `codebase-design` | `/workflow-codebase-design` |
 | `council` | `/t3-council` |
