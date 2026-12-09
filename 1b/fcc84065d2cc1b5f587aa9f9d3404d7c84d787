@@ -1,0 +1,119 @@
+INVENTORY.md
+  s_d01cc80129b326::t_e2bae612cfc4c6 31
+README.md
+  s_d01cc80129b326::t_45506a55586f83 95
+skills/.generated.json
+  s_d01cc80129b326::t_e62d3c90bbee6e 5,25,41,57,77,97,117,137,153,169,189,221,245,261,281,301,321,341,357,377,405,421,449,469,509,557,789,1121,1149,1185,1205,1225,1245,1265,1289,1325,1341,1365,1385,1417,1433
+skills/README.md
+  s_d01cc80129b326::t_4615b0f42d22df 13
+skills/t3-babysit-pr/COLLECTION.md
+  s_d01cc80129b326::t_6a7bfde8679cae 13
+skills/t3-council/COLLECTION.md
+  s_d01cc80129b326::t_7581ea8100e2ef 13
+skills/t3-file-pr/COLLECTION.md
+  s_d01cc80129b326::t_10f67eb76bc5c8 13
+skills/t3-full-send/COLLECTION.md
+  s_d01cc80129b326::t_6e68000c7f0817 13
+skills/t3-full-stop/COLLECTION.md
+  s_d01cc80129b326::t_09a0e0bfa1ba9b 13
+skills/t3-leaving-pr-comments/COLLECTION.md
+  s_d01cc80129b326::t_6320b69d3cb898 13
+skills/t3-modernize/COLLECTION.md
+  s_d01cc80129b326::t_499339df9a193b 13
+skills/t3-sol-loop/COLLECTION.md
+  s_d01cc80129b326::t_1b32d17819cbbb 13
+skills/t3-takeover/COLLECTION.md
+  s_d01cc80129b326::t_5888977b012bf6 13
+skills/workflow-build-loe/LICENSE
+  s_d01cc80129b326::t_97351e70c51808 1-21
+skills/workflow-build-loe/SKILL.md
+  s_d01cc80129b326::t_350522f183ba8f 1-38
+skills/workflow-build-loe/references/method.md
+  s_d01cc80129b326::t_e64d7dc34a0067 1-81
+skills/workflow-build-loe/references/workbook-spec.md
+  s_d01cc80129b326::t_b933ff834ff731 1-102
+skills/workflow-build-loe/scripts/validate_model.py
+  s_d01cc80129b326::t_e033ec0b29d21d 1-254
+skills/workflow-code-review/COLLECTION.md
+  s_d01cc80129b326::t_6e1ed1d985394d 13
+skills/workflow-codebase-design/COLLECTION.md
+  s_d01cc80129b326::t_623af3c4c887c2 13
+skills/workflow-domain-modeling/COLLECTION.md
+  s_d01cc80129b326::t_2cb50ca3af1047 13
+skills/workflow-dry-refactoring/COLLECTION.md
+  s_d01cc80129b326::t_60e1019a8f621c 13
+skills/workflow-grill-me/COLLECTION.md
+  s_d01cc80129b326::t_0b9c68e4c4064b 13
+skills/workflow-grill-with-docs/COLLECTION.md
+  s_d01cc80129b326::t_e52cc48420e606 13
+skills/workflow-grilling/COLLECTION.md
+  s_d01cc80129b326::t_87eac5790ffdad 13
+skills/workflow-handoff/COLLECTION.md
+  s_d01cc80129b326::t_3043e9623d789d 13
+skills/workflow-how/COLLECTION.md
+  s_d01cc80129b326::t_d73e31ea8da2c5 13
+skills/workflow-implement-spec/COLLECTION.md
+  s_d01cc80129b326::t_932e81922e35c8 13
+skills/workflow-improve/COLLECTION.md
+  s_d01cc80129b326::t_7ad7c71d238dac 13
+skills/workflow-jscpd/COLLECTION.md
+  s_d01cc80129b326::t_34afe7daac179b 13
+skills/workflow-prototype/COLLECTION.md
+  s_d01cc80129b326::t_bc94a54b00198b 13
+skills/workflow-research/COLLECTION.md
+  s_d01cc80129b326::t_732e238fcc040b 13
+skills/workflow-setup-matt-pocock-skills/COLLECTION.md
+  s_d01cc80129b326::t_3fee3d4bc13718 13
+skills/workflow-state-management/COLLECTION.md
+  s_d01cc80129b326::t_2e9bf026f5a63a 13
+skills/workflow-statechart/COLLECTION.md
+  s_d01cc80129b326::t_3e540146c23286 13
+skills/workflow-stately/COLLECTION.md
+  s_d01cc80129b326::t_9286f28547436a 13
+skills/workflow-tdd/COLLECTION.md
+  s_d01cc80129b326::t_e6806d81b91ed2 13
+skills/workflow-teach/COLLECTION.md
+  s_d01cc80129b326::t_47bc4f96bca5f6 13
+skills/workflow-to-questionnaire/COLLECTION.md
+  s_d01cc80129b326::t_ad92de3d27600a 13
+skills/workflow-to-spec/COLLECTION.md
+  s_d01cc80129b326::t_a3018cd72feb25 13
+skills/workflow-to-tickets/COLLECTION.md
+  s_d01cc80129b326::t_eede2be538d66b 13
+skills/workflow-wayfinder/COLLECTION.md
+  s_d01cc80129b326::t_2cc0df8a71204b 13
+skills/workflow-writing-for-agents/COLLECTION.md
+  s_d01cc80129b326::t_d220ba1ad56c9f 13
+skills/workflow-xstate-v5/COLLECTION.md
+  s_d01cc80129b326::t_08f07d70263204 13
+skills/workflow-xstate-v6/COLLECTION.md
+  s_d01cc80129b326::t_b8d8d13dad2eee 13
+skills/writing-i-have-adhd/COLLECTION.md
+  s_d01cc80129b326::t_ace558b4a701a1 13
+skills/writing-readme/COLLECTION.md
+  s_d01cc80129b326::t_812b5316addfb3 13
+skills/writing-simple-english/COLLECTION.md
+  s_d01cc80129b326::t_982c56e7381036 13
+skills/writing-technical-writing/COLLECTION.md
+  s_d01cc80129b326::t_64bf751b40b356 13
+skills/writing-unslop/COLLECTION.md
+  s_d01cc80129b326::t_dc521159793017 13
+sources.json
+  s_d01cc80129b326::t_6dbbae0b43e212 10-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1bfcc84065d2cc1b5f587aa9f9d3404d7c84d787",
+  "prompts": {},
+  "sessions": {
+    "s_d01cc80129b326": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24c7d-352d-79c2-95c5-b6dcd1b9d131",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dipesh <dipesh.walia@b-yond.com>"
+    }
+  }
+}
